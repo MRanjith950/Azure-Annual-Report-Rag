@@ -1,1 +1,1 @@
-# Annual_Report_Rag_with_Azure_Services
+# Annual-Report-Rag-with-Azure-Services
